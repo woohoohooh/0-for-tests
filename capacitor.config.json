@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.myapp",
+  "appName": "MyCapacitorApp",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
